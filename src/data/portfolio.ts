@@ -452,14 +452,6 @@ export const clients: Client[] = [
     group: "Active Brands",
   },
   {
-    id: "c32",
-    name: "Oxytees",
-    logo: "/images/clients/oxytees.png",
-    industry: "White Lable Store",
-    url: "https://oxytees.com/",
-    group: "Active Brands",
-  },
-  {
     id: "c33",
     name: "Kiddora Hub",
     logo: "/images/clients/kiddora-hub.png",
